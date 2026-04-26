@@ -1,0 +1,42 @@
+# Canvas
+WIDTH = 960
+HEIGHT = 1024
+FPS = 30
+
+# Timing
+MAX_IDLE_GAP_MS = 10_000
+MAX_VIDEO_DURATION_MS = 5 * 60 * 1000   
+
+# Thresholds
+SETTLE_BID_THRESHOLD = 0.99
+SETTLE_ASK_THRESHOLD = 0.01
+
+# Colors (RGB tuples)
+BG_COLOR = (10, 10, 10)
+ASK_COLOR = (220, 50, 50)
+BID_COLOR = (50, 220, 100)
+TEXT_COLOR = (230, 230, 230)
+SEPARATOR_COLOR = (180, 180, 180)
+HEADER_BG = (30, 30, 30)
+
+# Layout 
+PANEL_WIDTH = WIDTH // 2         
+HEADER_HEIGHT = 80
+ROW_HEIGHT = 56
+PADDING = 16
+LEFT_PANEL_X = 0
+RIGHT_PANEL_X = PANEL_WIDTH       
+
+# Ladder
+LADDER_LEVELS = 5
+
+# Output
+OUTPUT_DIR = "videos"
+
+# Formatting
+PRICE_FORMAT = "{:.2f}"
+SIZE_FORMAT = "{:,.2f}"
+
+# Font
+FONT_PRIMARY = "arial.ttf"
+FONT_FALLBACK = None
